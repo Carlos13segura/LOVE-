@@ -1,0 +1,16 @@
+{
+  "REACT-003": {
+    "occurrences": 18,
+    "confidence": 1,
+    "mastered_explicitly": false,
+    "first_seen": "2026-12-14T00:08:09.612Z",
+    "last_seen": "2026-12-14T00:33:44.669Z"
+  },
+  "SEC-004": {
+    "occurrences": 4,
+    "confidence": 1,
+    "mastered_explicitly": false,
+    "first_seen": "2026-12-14T00:08:09.613Z",
+    "last_seen": "2026-12-14T00:20:31.068Z"
+  }
+}
